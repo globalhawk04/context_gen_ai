@@ -1,5 +1,9 @@
 # CognitiveCompiler 🧠⚙️
 
+
+## notes:
+This represents sophisticated thinking about prompt design, but I suspect in practice, a well-crafted 3-sentence prompt often outperforms a 15-token compiled instruction set. The complexity may be fighting the medium rather than leveraging it.  Hwoever the key point here is to document power tokens and understand that there are certian words that heavily influence outcome.  
+
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
 ![Status](https://img.shields.io/badge/Status-Production%20Ready-green)
 ![License](https://img.shields.io/badge/License-MIT-lightgrey)
